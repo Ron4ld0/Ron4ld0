@@ -31,8 +31,6 @@ class Ronaldo:
 
 <img src="https://img.shields.io/badge/🏆_1º_lugar-Hackathon_Match_Tech-FFB300?style=for-the-badge" />
 <img src="https://img.shields.io/badge/🚀_Top_1.000-de_60.000_·_Santander_Tech+-EC0000?style=for-the-badge" />
-<img src="https://img.shields.io/badge/💡_Prêmio_Finep_2025-Solução_vencedora_NE_(ZUQ)-2196F3?style=for-the-badge" />
-
 </div>
 
 ---
